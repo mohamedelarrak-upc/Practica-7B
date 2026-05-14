@@ -78,10 +78,6 @@ Valores numéricos continuos que representan la amplitud de la señal de audio c
 ### Serial Plotter
 Abriendo el Serial Plotter (`Monitor > Plotter`) se visualiza la **forma de onda** del audio en tiempo real. En silencio los valores oscilan cerca de 0; con sonido se aprecian picos proporcionales a la intensidad.
 
-## Fotos del montaje
-
-![alt text](<../../Downloads/WhatsApp Image 2026-05-04 at 19.53.34.jpeg>)
-
 ## Explicación del protocolo I2S en este ejercicio
 
 A diferencia de la Práctica 7A donde el ESP32 transmitía audio (modo TX), aquí opera en modo **RX (recepción)**:
